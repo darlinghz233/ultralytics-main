@@ -1,0 +1,13 @@
+train: /home/io-d/yolov8/ultralytics-main/dataset/data/train/images
+val: /home/io-d/yolov8/ultralytics-main/dataset/data/valid/images
+test: /home/io-d/yolov8/ultralytics-main/dataset/data/test/images
+
+nc: 14
+names: ['animal', 'ball', 'boat', 'bridge', 'buoy', 'grass', 'harbor', 'mast', 'person', 'platform', 'rock', 'rubbish', 'ship', 'tree']
+
+# roboflow:
+#   workspace: ding-hangzi
+#   project: usv-3rsga
+#   version: 1
+#   license: CC BY 4.0
+#   url: https://universe.roboflow.com/ding-hangzi/usv-3rsga/dataset/1
