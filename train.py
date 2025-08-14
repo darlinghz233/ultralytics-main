@@ -6,7 +6,7 @@ model = YOLO("/home/io-d/yolov8/ultralytics-main/runs/detect/train4/weights/last
 # 在 COCO8 数据集上训练模型 100 个周期
 train_results = model.train(
     data="/home/io-d/yolov8/ultralytics-main/dataset/data/data.yaml",  # 数据集配置文件路径
-    epochs=200,  # 训练周期数
+    epochs=1,  # 训练周期数
     imgsz=640,  # 训练图像尺寸
     device="0", # 运行设备（例如 'cpu', 0, [0,1,2,3]）
     batch=6,

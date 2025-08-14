@@ -168,3 +168,5 @@ pnnx*
 
 # calibration image
 calibration_*.npy
+
+dataset/data/USV.v1i.yolov8.zip
