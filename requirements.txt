@@ -14,7 +14,7 @@ psutil==7.0.0
 pyparsing==3.2.3
 python-dateutil==2.9.0.post0
 PyYAML==6.0.2
-requests==2.32.4
+requests==2.32.5
 six==1.17.0
 torch==1.13.1+cu117
 torchaudio==0.13.1+cu117
