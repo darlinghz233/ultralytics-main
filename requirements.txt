@@ -20,5 +20,5 @@ torch==1.13.1+cu117
 torchaudio==0.13.1+cu117
 torchvision==0.14.1+cu117
 tqdm==4.67.1
-typing_extensions==4.14.1
+typing_extensions==4.15.0
 urllib3==2.5.0
